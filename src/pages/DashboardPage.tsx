@@ -1,7 +1,8 @@
 import { MetricCard, ProgressRail, SectionCard, SectionTitle, StatusPill } from "../components/ui";
+import { asset } from "../lib/assets";
 
-const heroImage = "/assets/images/spine/hero_main.png";
-const dashboardOverviewImage = "/assets/images/spine/dashboard-overview-2.png";
+const heroImage = asset("/assets/images/spine/hero_main.png");
+const dashboardOverviewImage = asset("/assets/images/spine/dashboard-overview-2.png");
 
 const metrics: {
   label: string;

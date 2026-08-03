@@ -1,18 +1,20 @@
+import { asset } from "../lib/assets";
+
 export const imageMap = {
-  heroMain: "/assets/images/spine/hero_main.png",
-  heroHeatBoost: "/assets/images/spine/hero_heat_boost.png",
-  fsuOverview: "/assets/images/spine/fsu_overview.png",
-  fsuBone: "/assets/images/spine/fsu_bone.png",
-  fsuDisc: "/assets/images/spine/fsu_disc.png",
-  fsuMuscle: "/assets/images/spine/fsu_muscle.png",
-  concept: "/assets/images/spine/spine-concept.png",
-  mriProcess1: "/assets/images/spine/mri-process-1.png",
-  mriProcess2: "/assets/images/spine/mri-process-2.png",
-  mriProcess3: "/assets/images/spine/mri-process-3.png",
-  mriProcess4: "/assets/images/spine/mri-process-4.png",
-  mriDiscHerniation: "/assets/images/spine/mri-disc-herniation.jpg",
-  mriMuscleFat: "/assets/images/spine/mri-muscle-fat.png",
-  mriLigamentThickness: "/assets/images/spine/mri-ligament-thickness.png"
+  heroMain: asset("/assets/images/spine/hero_main.png"),
+  heroHeatBoost: asset("/assets/images/spine/hero_heat_boost.png"),
+  fsuOverview: asset("/assets/images/spine/fsu_overview.png"),
+  fsuBone: asset("/assets/images/spine/fsu_bone.png"),
+  fsuDisc: asset("/assets/images/spine/fsu_disc.png"),
+  fsuMuscle: asset("/assets/images/spine/fsu_muscle.png"),
+  concept: asset("/assets/images/spine/spine-concept.png"),
+  mriProcess1: asset("/assets/images/spine/mri-process-1.png"),
+  mriProcess2: asset("/assets/images/spine/mri-process-2.png"),
+  mriProcess3: asset("/assets/images/spine/mri-process-3.png"),
+  mriProcess4: asset("/assets/images/spine/mri-process-4.png"),
+  mriDiscHerniation: asset("/assets/images/spine/mri-disc-herniation.jpg"),
+  mriMuscleFat: asset("/assets/images/spine/mri-muscle-fat.png"),
+  mriLigamentThickness: asset("/assets/images/spine/mri-ligament-thickness.png")
 };
 
 export const caseProfile = {
