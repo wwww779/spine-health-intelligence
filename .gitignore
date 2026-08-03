@@ -1,0 +1,23 @@
+# Dependencies and build output
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Local previews and workspace-only material
+*.log
+backups/
+output/
+reference/
+Brain_Aging_Counts.xlsx
+
+# Environment and editor state
+.env
+.env.*
+.DS_Store
+Thumbs.db
+__pycache__/
+.npm-cache/
+.vercel-data/
+.vercel-config/
+.vercel/
+.gh-config/
