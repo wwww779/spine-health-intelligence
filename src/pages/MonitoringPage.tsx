@@ -2,10 +2,11 @@ import { motion } from "framer-motion";
 import { Cell, Line, LineChart, Pie, PieChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
 import { ActionButton, SectionCard, SectionTitle, StatusPill } from "../components/ui";
 import { monitoringSeries, monitoringStats } from "../data/mockData";
+import { asset } from "../lib/assets";
 
-const magneticThermalSuitImage = "/assets/images/spine/magnetic-thermal-suit.png";
-const ultrasoundTherapyImage = "/assets/images/spine/ultrasound-therapy.png";
-const microwaveStimulationDeviceImage = "/assets/images/spine/lxh-wb101d-device.png";
+const magneticThermalSuitImage = asset("/assets/images/spine/magnetic-thermal-suit.png");
+const ultrasoundTherapyImage = asset("/assets/images/spine/ultrasound-therapy.png");
+const microwaveStimulationDeviceImage = asset("/assets/images/spine/lxh-wb101d-device.png");
 
 const therapyCards = [
   {

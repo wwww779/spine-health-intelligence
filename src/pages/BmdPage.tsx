@@ -1,9 +1,10 @@
 import { motion } from "framer-motion";
 import { Bar, BarChart, CartesianGrid, Cell, ResponsiveContainer, XAxis, YAxis } from "recharts";
 import { SectionCard, SectionTitle, StatusPill } from "../components/ui";
+import { asset } from "../lib/assets";
 
-const sourceImage = "/assets/images/spine/bmd-source.jpeg";
-const interpretationImage = "/assets/images/spine/bmd-interpretation.jpeg";
+const sourceImage = asset("/assets/images/spine/bmd-source.jpeg");
+const interpretationImage = asset("/assets/images/spine/bmd-interpretation.jpeg");
 
 const coreMetrics = [
   { label: "T-score", value: "-1.9" },

@@ -1,8 +1,9 @@
 import { motion } from "framer-motion";
 import { AlertTriangle, CheckCircle2, Ruler, ScanLine } from "lucide-react";
 import { SectionCard, SectionTitle, StatusPill } from "../components/ui";
+import { asset } from "../lib/assets";
 
-const radiographImage = "/assets/images/spine/lumbar-xray-demo-deidentified.png";
+const radiographImage = asset("/assets/images/spine/lumbar-xray-demo-deidentified.png");
 
 const metrics = [
   { label: "腰椎前凸角", value: "38°", note: "参考范围 40–60°", tone: "warning" as const },

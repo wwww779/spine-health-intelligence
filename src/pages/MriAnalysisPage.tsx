@@ -1,35 +1,36 @@
 import { motion } from "framer-motion";
 import { useState } from "react";
 import { SectionCard, SectionTitle, StatusPill } from "../components/ui";
+import { asset } from "../lib/assets";
 
 type MriTab = "disc" | "muscle" | "vertebra";
 
-const primaryImage = "/assets/images/spine/mri-process-3.png";
-const overlayImage = "/assets/images/spine/mri-muscle-fat.png";
+const primaryImage = asset("/assets/images/spine/mri-process-3.png");
+const overlayImage = asset("/assets/images/spine/mri-muscle-fat.png");
 
 const workflowSteps = [
   {
     id: "raw",
     label: "原始序列",
-    src: "/assets/images/spine/mri-process-1.png",
+    src: asset("/assets/images/spine/mri-process-1.png"),
     note: "导入腰椎 MRI 原始序列"
   },
   {
     id: "segmentation",
     label: "分割流程",
-    src: "/assets/images/spine/mri-process-2.png",
+    src: asset("/assets/images/spine/mri-process-2.png"),
     note: "自动完成结构分割与区域识别"
   },
   {
     id: "level",
     label: "结构勾画",
-    src: "/assets/images/spine/mri-disc-herniation.jpg",
+    src: asset("/assets/images/spine/mri-disc-herniation.jpg"),
     note: "定位责任节段与异常突出位置"
   },
   {
     id: "heatmap",
     label: "结构热图",
-    src: "/assets/images/spine/mri-process-4.png",
+    src: asset("/assets/images/spine/mri-process-4.png"),
     note: "输出结构关注区域与异常热区"
   }
 ] as const;

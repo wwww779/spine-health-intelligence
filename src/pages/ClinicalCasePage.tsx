@@ -1,6 +1,7 @@
 import { SectionCard, SectionTitle, StatusPill } from "../components/ui";
+import { asset } from "../lib/assets";
 
-const clinicalOverviewImage = "/assets/images/spine/clinical-fsu-overview.png";
+const clinicalOverviewImage = asset("/assets/images/spine/clinical-fsu-overview.png");
 
 const caseFacts = [
   { label: "病例编号", value: "SP-2024-04621" },

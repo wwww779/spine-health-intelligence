@@ -1,5 +1,6 @@
 import { Area, AreaChart, CartesianGrid, ReferenceLine, ResponsiveContainer, XAxis, YAxis } from "recharts";
 import { ImageFrame, MetricCard, SectionCard, SectionTitle, StatusPill } from "../components/ui";
+import { asset } from "../lib/assets";
 
 const ageDistribution = [
   { age: "40岁人群", lower: 38, median: 41, upper: 46 },
@@ -13,19 +14,19 @@ const driverCards = [
     label: "椎旁肌退变",
     value: 36,
     detail: "脂肪浸润 31%，位于P82",
-    image: "/assets/images/spine/fsu_muscle.png"
+    image: asset("/assets/images/spine/fsu_muscle.png")
   },
   {
     label: "椎间盘退变",
     value: 34,
     detail: "L4/5 Pfirrmann IV级",
-    image: "/assets/images/spine/fsu_disc.png"
+    image: asset("/assets/images/spine/fsu_disc.png")
   },
   {
     label: "骨密度下降",
     value: 24,
     detail: "T-score -1.9",
-    image: "/assets/images/spine/fsu_bone.png"
+    image: asset("/assets/images/spine/fsu_bone.png")
   }
 ];
 
